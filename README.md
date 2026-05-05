@@ -1,0 +1,1 @@
+A simple cli that uses LLM with tool calling to clone scaler website
