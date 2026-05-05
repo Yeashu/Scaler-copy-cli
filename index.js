@@ -4,6 +4,7 @@ import { OpenAI } from "openai";
 import { zodResponseFormat } from "openai/helpers/zod";
 import { z } from "zod";
 import { system_prompt, few_shot_examples } from "./prompt.js";
+import { tool_map } from "./tools.js"
 
 const client = new OpenAI({
   baseURL: process.env.API_URL,
